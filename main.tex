@@ -1,7 +1,8 @@
 \documentclass[a4paper,12pt]{article}
 
-\usepackage[utf8]{inputenc}
-\usepackage[vietnamese]{babel}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage[english]{babel}
 \usepackage{geometry}
 \usepackage{graphicx}
 \usepackage{float}
@@ -98,7 +99,7 @@
     \item \textbf{Tiền xử lý:} resize, chuyển RGB, normalize, preview augmentation thông qua \texttt{display\_augmentation\_preview()}.
     \item \textbf{Predict:} \texttt{predictor.predict()} trả lại lớp dự đoán, độ tin cậy, vector logits.
     \item \textbf{Diễn giải + report:} heatmap, highlight vùng bệnh, biểu đồ Plotly, mapping sang khuyến nghị trong \texttt{config.DISEASE\_INFO}.
-    \item \textbf{Lưu lịch sử:} push vào \texttt{st.session\_state.history} và tạo file CSV khi người dùng nhấn \texttt{``📥 Xuất lịch sử''}.
+    \item \textbf{Lưu lịch sử:} push vào \texttt{st.session\_state.history} và tạo file CSV khi người dùng nhấn \texttt{``Export lịch sử''}.
 \end{enumerate}
 
 \section{Triển khai \& vận hành}
@@ -136,7 +137,7 @@ Thiết lập GitHub Actions (ví dụ workflow \texttt{streamlit-app.yaml}) đ�
 
 \section{Logging \& Giám sát}
 \begin{itemize}
-    \item Sidebar cung cấp nút \texttt{📥 Xuất lịch sử dự đoán} (CSV gồm tên ảnh, lớp dự đoán, xác suất, timestamp).
+    \item Sidebar cung cấp nút \texttt{Export lịch sử dự đoán} (CSV gồm tên ảnh, lớp dự đoán, xác suất, timestamp).
     \item Có thể dùng dữ liệu trong \texttt{outputs/} làm input cho dashboard phân tích (Metabase, Superset...).
     \item Gợi ý thêm cron job hoặc script dọn file cũ để tiết kiệm dung lượng.
 \end{itemize}
