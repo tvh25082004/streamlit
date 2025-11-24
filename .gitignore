@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.egg-info/
+*.log
+*.tmp
+*.swp
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Generated artifacts
+outputs/
+data/cache/
+
+# Checkpoints exported during experiments
+checkpoints/
+
