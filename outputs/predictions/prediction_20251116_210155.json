@@ -1,0 +1,20 @@
+{
+  "timestamp": "20251116_210155",
+  "predicted_class": "Class_0",
+  "confidence": 0.9988248944282532,
+  "is_confident": true,
+  "top_predictions": [
+    {
+      "class": "Class_0",
+      "probability": 0.9988248944282532
+    },
+    {
+      "class": "Class_5",
+      "probability": 0.0008456285577267408
+    },
+    {
+      "class": "Class_7",
+      "probability": 0.00011258688027737662
+    }
+  ]
+}
